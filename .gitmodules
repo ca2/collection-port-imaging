@@ -38,3 +38,7 @@
 	path = tinyexr
 	url = ../../cpp-port/tinyexr
 	branch = main
+[submodule "freeimage"]
+	path = freeimage
+	url = https://github.com/cpp-port/port_freeimage.git
+	branch = codex/portable-linux-formula-signed
